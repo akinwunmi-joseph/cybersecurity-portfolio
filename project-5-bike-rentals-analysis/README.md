@@ -69,7 +69,7 @@ The graph notebooks (02–07) examine:
 - Growth in rentals between 2011 and 2012
 - Correlations among numeric features
 
-The analysis also identifies strong correlation between `temp` and `atemp`, so only temperature is retained for modeling.
+Because `atemp` is very strongly correlated with `temp` (r = 0.988), only temperature is retained for modeling. The correlation matrix does not include `atemp`.
 
 ### 4. Feature engineering
 
